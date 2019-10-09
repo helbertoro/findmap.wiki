@@ -21,15 +21,23 @@
 ### Caso 3
 | CU-1003 | Buscar ubicaciones |
 | ------ | ------ |
-| Precondición | <ul><li>Iniciar sesión</li></ul> |
+| Precondición | Iniciar sesión |
 | Secuencia | <ol><li>Click en el input de búsqueda</li><li>Realizar la búsqueda<ul><li>Escribir el lugar deseado</li><li>Seleccionar una opción recomendada</li><li>Seleccionar un lugar favorito</li></ul></li><li>Seleccionar la ruta deseada</li></ol> |
 | Post-condición |  |
-| Comentarios | <ul><li>Recomendaciones para la búsqueda</li><li>Imprimir lugares favoritos</li><li>Si no encuentra resultados mantener al usuario en la vista de búsqueda</li></ul> |
+| Comentarios | <ul><li>Recomendaciones para la búsqueda</li><li>Imprimir lugares favoritos</li><li>Tiempo por cada ruta</li><li>Tráfico por cada ruta</li><li>Si no encuentra resultados mantener al usuario en la vista de búsqueda</li></ul> |
 
 ### Caso 4
 | CU-1004 | Editar perfil |
 | ------ | ------ |
-| Precondición | <ul><li>Crear cuenta</li><li>Iniciar sesión</li></ul> |
+| Precondición | Iniciar sesión |
 | Secuencia | <ol><li> Clic en desplegar opciones </li> <li> Clic en editar perfil </li> <li> Guardar los cambios </li></ol> |
 | Post-condición |  |
 | Comentarios | <ul> <li>Opciones de edición de perfil <ul> <li> Nombre </li> <li> Contraseña </li> <li> Foto </li> </ul> </li> </ul> |
+
+### Caso 5
+| CU-1004 | Reportes de tráfico |
+| ------ | ------ |
+| Precondición | Iniciar sesión |
+| Secuencia | <ol><li> Clic en botón "Nuevo reporte" </li> <li> Seleccionar el tipo de reporte </li> <li> Guardar </li></ol> |
+| Post-condición | <ul><li>Mostrar el nuevo reporte en el mapa</li></ul> |
+| Comentarios | <ul> <li>Listar tipo de reportes</li><li>El reporte debe tener tiempo de vencimiento</li> </ul> |
