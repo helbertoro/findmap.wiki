@@ -9,7 +9,7 @@ FindMap es una aplicación realizada para la Escuela Javacript de [Platzi](https
 * Arquitectura CSS -> BEM
 * ReactJs
 
-## Funcionamiento
+## Utilidad
 
 * Búsqueda de lugares
 * Pantalla de mapa con opciones de rutas que puede tomar para llegar al destino
