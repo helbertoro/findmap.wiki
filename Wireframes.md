@@ -23,3 +23,5 @@
 ## Pantalla 6: Búsqueda fallida
 
 ![](http://idcbis.org.co/wireframes/B%C3%BAsqueda%20fallida.png)
+
+[Regresar al home](https://github.com/helbertoro/findmap/wiki/Home/)
