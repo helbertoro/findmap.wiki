@@ -35,9 +35,19 @@
 | Comentarios | <ul> <li>Opciones de edición de perfil <ul> <li> Nombre </li> <li> Contraseña </li> <li> Foto </li> </ul> </li> </ul> |
 
 ### Caso 5
-| CU-1004 | Reportes de tráfico |
+| CU-1005 | Reportes de tráfico |
 | ------ | ------ |
 | Precondición | Iniciar sesión |
 | Secuencia | <ol><li> Clic en botón "Nuevo reporte" </li> <li> Seleccionar el tipo de reporte </li> <li> Guardar </li></ol> |
 | Post-condición | <ul><li>Mostrar el nuevo reporte en el mapa</li></ul> |
 | Comentarios | <ul> <li>Listar tipo de reportes</li><li>El reporte debe tener tiempo de vencimiento</li> </ul> |
+
+## Administrador
+
+### Caso 1
+| CA-1001 | Editar o eliminar reportes |
+| ------ | ------ |
+| Precondición | Iniciar sesión |
+| Secuencia | <ol><li> Clic en botón "Edtar" o "Eliminar" reporte </li> <li> Confirmar la decisión </li> <li> Guardar </li></ol> |
+| Post-condición | <ul><li>Eliminar el reporte en el mapa</li></ul> |
+| Comentarios | <ul> <li>Listar todos los reportes</li> </ul> |
