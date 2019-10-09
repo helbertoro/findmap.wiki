@@ -25,5 +25,5 @@ FindMap es una aplicación realizada para la Escuela Javacript de [Platzi](https
 
 ## Documentación
 
-* [Casos de uso](test)
+* [Casos de uso](https://github.com/helbertoro/findmap/wiki/Casos-de-uso)
 
